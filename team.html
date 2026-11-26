@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c1220"><title>بيانات الفريق | مشاريع البكالوريا المصرية</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="form-page">
+  <div class="watermark">مشاريع البكالوريا المصرية</div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">م</span><span>مشاريع <b>البكالوريا المصرية</b></span></a>
+    <div class="header-actions">
+      <a class="back-link" href="project.html">تعديل المشروع</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="تبديل الوضع">
+        <span class="sun">☀</span><span class="moon">☾</span>
+      </button>
+    </div>
+  </header>
+  <main class="wizard-shell">
+    <div class="progress-head"><span>الخطوة 2 من 3</span><span>بيانات الفريق</span></div>
+    <div class="progress-track"><i style="width:66.66%"></i></div>
+    <section class="form-card">
+      <div class="step-kicker">الخطوة الثانية</div><h1>بيانات الفريق</h1><p class="muted">أدخل بيانات قائد الفريق وأسماء الطلاب الخمسة.</p>
+      <form id="teamForm">
+        <div class="field-grid">
+          <div><label for="leaderName">اسم قائد الفريق <span>*</span></label><input id="leaderName" required placeholder="الاسم بالكامل"></div>
+          <div><label for="leaderPhone">رقم هاتف قائد الفريق <span>*</span></label><input id="leaderPhone" required type="tel" inputmode="tel" placeholder="01xxxxxxxxx"></div>
+          <div><label for="school">اسم المدرسة <span>*</span></label><input id="school" required placeholder="اسم المدرسة"></div>
+          <div><label for="admin">الإدارة التعليمية <span>*</span></label><input id="admin" required placeholder="الإدارة التعليمية"></div>
+          <div class="full"><label for="governorate">المحافظة <span>*</span></label><input id="governorate" required placeholder="المحافظة"></div>
+        </div>
+        <div class="team-title"><h2>أسماء أعضاء الفريق</h2><span>5 طلاب</span></div>
+        <div class="student-list">
+          <div class="student-field"><label for="student1">الطالب الأول (قائد الفريق) <span>*</span></label><input id="student1" required placeholder="اسم الطالب الأول"></div>
+          <div class="student-field"><label for="student2">الطالب الثاني <span>*</span></label><input id="student2" required placeholder="اسم الطالب الثاني"></div>
+          <div class="student-field"><label for="student3">الطالب الثالث <span>*</span></label><input id="student3" required placeholder="اسم الطالب الثالث"></div>
+          <div class="student-field"><label for="student4">الطالب الرابع <span>*</span></label><input id="student4" required placeholder="اسم الطالب الرابع"></div>
+          <div class="student-field"><label for="student5">الطالب الخامس <span>*</span></label><input id="student5" required placeholder="اسم الطالب الخامس"></div>
+        </div>
+        <div class="form-actions"><a class="btn btn-outline" href="project.html">السابق</a><button class="btn btn-primary" type="submit">مراجعة الطلب <span>←</span></button></div>
+      </form>
+    </section>
+    <p class="secure-note">تأكد من صحة رقم الهاتف حتى نتمكن من التواصل مع قائد الفريق.</p>
+  </main>
+  <footer>© 2026 مشاريع البكالوريا المصرية</footer>
+  <script src="script.js"></script>
+</body>
+</html>

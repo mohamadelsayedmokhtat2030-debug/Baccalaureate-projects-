@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c1220"><title>بيانات المشروع | مشاريع البكالوريا المصرية</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="form-page">
+  <div class="watermark">مشاريع البكالوريا المصرية</div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">م</span><span>مشاريع <b>البكالوريا المصرية</b></span></a>
+    <div class="header-actions">
+      <a class="back-link" href="index.html">العودة للرئيسية</a>
+      <button id="themeToggle" class="theme-toggle" aria-label="تبديل الوضع">
+        <span class="sun">☀</span><span class="moon">☾</span>
+      </button>
+    </div>
+  </header>
+  <main class="wizard-shell">
+    <div class="progress-head"><span>الخطوة 1 من 3</span><span>بيانات المشروع</span></div>
+    <div class="progress-track"><i style="width:33.33%"></i></div>
+    <section class="form-card">
+      <div class="step-kicker">الخطوة الأولى</div><h1>احكيلنا عن مشروعك</h1><p class="muted">اكتب اسم المشروع وفكرته بالتفصيل، وسنستخدم البيانات دي في تجهيز طلبك.</p>
+      <form id="projectForm">
+        <label for="projectName">اسم المشروع <span>*</span></label>
+        <input id="projectName" name="projectName" required maxlength="120" placeholder="اكتب اسم المشروع">
+        <label for="projectIdea">فكرة المشروع / موضوعه <span>*</span></label>
+        <textarea id="projectIdea" name="projectIdea" required rows="7" placeholder="اشرح فكرة المشروع والهدف منه والمشكلة التي يناقشها..."></textarea>
+        <label for="projectNotes">ملاحظات إضافية <small>(اختياري)</small></label>
+        <textarea id="projectNotes" name="projectNotes" rows="3" placeholder="أي تفاصيل تحب توضحها عن المشروع"></textarea>
+        <div class="form-actions"><a class="btn btn-outline" href="deliverables.html">السابق</a><button class="btn btn-primary" type="submit">التالي: بيانات الفريق <span>←</span></button></div>
+      </form>
+    </section>
+    <p class="secure-note">بياناتك ستظهر لك للمراجعة قبل فتح واتساب وإرسال الطلب.</p>
+  </main>
+  <footer>© 2026 مشاريع البكالوريا المصرية</footer>
+  <script src="script.js"></script>
+</body>
+</html>
