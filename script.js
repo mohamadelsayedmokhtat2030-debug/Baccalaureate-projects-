@@ -141,6 +141,6 @@ ${d.students.map((n, i) => (i + 1) + ". " + n).join("\n")}
 5- ملف البحث الأساسي من 3000 إلى 5000 كلمة
 
 أرجو تأكيد استلام الطلب وتوضيح الخطوة التالية.`;
-    window.open("https://wa.me/201554238612?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+    window.open("https://wa.me/201508726330?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
   });
 }
